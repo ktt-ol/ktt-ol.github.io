@@ -5,8 +5,103 @@
     <link rel="self" type="application/atom+xml" href="https://www.mainframe.io/atom.xml"/>
     <link rel="alternate" type="text/html" href="https://www.mainframe.io"/>
     <generator uri="https://www.getzola.org/">Zola</generator>
-    <updated>2026-11-14T15:06:51+00:00</updated>
+    <updated>2026-11-23T00:32:15+00:00</updated>
     <id>https://www.mainframe.io/atom.xml</id>
+    <entry xml:lang="de">
+        <title>IFS 1934</title>
+        <published>2026-11-23T00:32:15+00:00</published>
+        <updated>2026-11-23T00:32:15+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Markus Framer
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://www.mainframe.io/images/ifs/2026/1934/"/>
+        <id>https://www.mainframe.io/images/ifs/2026/1934/</id>
+        
+        <content type="html" xml:base="https://www.mainframe.io/images/ifs/2026/1934/"></content>
+        
+    </entry>
+    <entry xml:lang="de">
+        <title>IFS 1933</title>
+        <published>2026-11-21T17:57:21+00:00</published>
+        <updated>2026-11-21T17:57:21+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Markus Framer
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://www.mainframe.io/images/ifs/2026/1933/"/>
+        <id>https://www.mainframe.io/images/ifs/2026/1933/</id>
+        
+        <content type="html" xml:base="https://www.mainframe.io/images/ifs/2026/1933/"></content>
+        
+    </entry>
+    <entry xml:lang="de">
+        <title>IFS 1932</title>
+        <published>2026-11-21T17:38:38+00:00</published>
+        <updated>2026-11-21T17:38:38+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Markus Framer
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://www.mainframe.io/images/ifs/2026/1932/"/>
+        <id>https://www.mainframe.io/images/ifs/2026/1932/</id>
+        
+        <content type="html" xml:base="https://www.mainframe.io/images/ifs/2026/1932/"></content>
+        
+    </entry>
+    <entry xml:lang="de">
+        <title>IFS 1930</title>
+        <published>2026-11-20T19:01:13+00:00</published>
+        <updated>2026-11-20T19:01:13+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Markus Framer
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://www.mainframe.io/images/ifs/2026/1930/"/>
+        <id>https://www.mainframe.io/images/ifs/2026/1930/</id>
+        
+        <content type="html" xml:base="https://www.mainframe.io/images/ifs/2026/1930/"></content>
+        
+    </entry>
+    <entry xml:lang="de">
+        <title>IFS 1931</title>
+        <published>2026-11-20T19:01:13+00:00</published>
+        <updated>2026-11-20T19:01:13+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Markus Framer
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://www.mainframe.io/images/ifs/2026/1931/"/>
+        <id>https://www.mainframe.io/images/ifs/2026/1931/</id>
+        
+        <content type="html" xml:base="https://www.mainframe.io/images/ifs/2026/1931/"></content>
+        
+    </entry>
     <entry xml:lang="de">
         <title>IFS 1928</title>
         <published>2026-11-14T15:06:51+00:00</published>
