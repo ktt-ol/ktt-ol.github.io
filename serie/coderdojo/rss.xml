@@ -7,7 +7,44 @@
       <generator>Zola</generator>
       <language>de</language>
       <atom:link href="https://www.mainframe.io/serie/coderdojo/rss.xml" rel="self" type="application/rss+xml"/>
-      <lastBuildDate>Sun, 30 Nov 2025 21:55:00 +0000</lastBuildDate>
+      <lastBuildDate>Sat, 05 Dec 2026 19:42:00 +0000</lastBuildDate>
+      <item>
+          <title>Weihnachts-Specials und Geschenkebasteln 🎄</title>
+          <pubDate>Sat, 05 Dec 2026 19:42:00 +0000</pubDate>
+          <author>Markus Framer</author>
+          <link>https://www.mainframe.io/blog/2026/nikolaus-geschenkebasteln/</link>
+          <guid>https://www.mainframe.io/blog/2026/nikolaus-geschenkebasteln/</guid>
+          <description xml:base="https://www.mainframe.io/blog/2026/nikolaus-geschenkebasteln/">&lt;p&gt;Auch dieses Jahr wird es im Mainframe wieder weihnachtlich – und zwar gleich
+zweimal.&lt;&#x2F;p&gt;
+&lt;h2 id=&quot;coderdojo-nikolaus-edition-sonntag-6-12&quot;&gt;CoderDojo Nikolaus-Edition – Sonntag, 6.12.&lt;&#x2F;h2&gt;
+&lt;p&gt;Passend zum Nikolaustag findet am &lt;strong&gt;Sonntag, den 6.12. von 14:30 bis 17:30 Uhr&lt;&#x2F;strong&gt;
+unser &lt;strong&gt;CoderDojo #124&lt;&#x2F;strong&gt; in der &lt;strong&gt;Nikolaus-Edition&lt;&#x2F;strong&gt; statt.&lt;&#x2F;p&gt;
+&lt;p&gt;&lt;strong&gt;Lasercutter, Nähmaschinen und 3D-Drucker&lt;&#x2F;strong&gt; sind in Betrieb, um
+Weihnachtsgeschenke, Deko-Ideen und allerlei Festliches herzustellen. Dazu gibt
+es die passende Weihnachtsatmosphäre im Space und Snacks.&lt;&#x2F;p&gt;
+&lt;p&gt;Zusätzlich zum Nikolaus-Angebot wird natürlich auch wieder programmiert – mit
+Scratch, Python, Mikrocontrollern und vielem mehr.&lt;&#x2F;p&gt;
+&lt;p&gt;Der Sonntag lohnt sich übrigens doppelt: Direkt im Anschluss geht es im Space
+weiter. Ab &lt;strong&gt;18:00 Uhr&lt;&#x2F;strong&gt; findet der &lt;a rel=&quot;noopener nofollow noreferrer&quot; target=&quot;_blank&quot; href=&quot;https:&#x2F;&#x2F;di.day&#x2F;&quot;&gt;DI.DAY&lt;&#x2F;a&gt; statt (diesmal
+etwas kürzer als sonst und im Fediverse-Special) und um &lt;strong&gt;19:42 Uhr&lt;&#x2F;strong&gt; beginnt dann
+unsere diesjährige &lt;strong&gt;Mitgliederversammlung&lt;&#x2F;strong&gt;.&lt;&#x2F;p&gt;
+&lt;p&gt;Die CoderDojos sind für alle von 7-17 Jahren geeignet. Mehr Informationen und den
+Link zur Anmeldung findet ihr hier:&lt;&#x2F;p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a rel=&quot;noopener nofollow noreferrer&quot; target=&quot;_blank&quot; href=&quot;https:&#x2F;&#x2F;www.kreativitaet-trifft-technik.de&#x2F;projekte&#x2F;coderdojo&#x2F;&quot;&gt;Infos: ktt-ol.de&#x2F;projekte&#x2F;coderdojo&lt;&#x2F;a&gt;&lt;&#x2F;li&gt;
+&lt;li&gt;&lt;a rel=&quot;noopener nofollow noreferrer&quot; target=&quot;_blank&quot; href=&quot;https:&#x2F;&#x2F;codeclub.org&#x2F;en&#x2F;clubs&#x2F;de&#x2F;oldenburg&#x2F;oldenburg-ktt&#x2F;&quot;&gt;Anmeldung: codeclub.org Oldenburg&lt;&#x2F;a&gt;&lt;&#x2F;li&gt;
+&lt;&#x2F;ul&gt;
+&lt;h2 id=&quot;offenes-geschenkebasteln-samstag-12-12&quot;&gt;Offenes Geschenkebasteln – Samstag, 12.12.&lt;&#x2F;h2&gt;
+&lt;p&gt;Eine Woche später sind die Großen dran: Am &lt;strong&gt;Samstag, den 12.12. von 16:00 bis
+19:00 Uhr&lt;&#x2F;strong&gt; laden wir zum &lt;strong&gt;offenen Geschenkebasteln&lt;&#x2F;strong&gt; ein.&lt;&#x2F;p&gt;
+&lt;p&gt;Das Angebot richtet sich an alle ab etwa 14 Jahren – also an Jugendliche
+genauso wie an Erwachsene, die ihre Weihnachtseinkäufe noch nicht erledigt haben
+(oder lieber etwas Selbstgemachtes verschenken wollen).&lt;&#x2F;p&gt;
+&lt;p&gt;Schaut vorbei – wir freuen uns auf euch! ✨&lt;&#x2F;p&gt;
+&lt;p&gt;&lt;img src=&quot;..&#x2F;..&#x2F;..&#x2F;media&#x2F;blog&#x2F;2026&#x2F;weihnachten&#x2F;tangram.jpg&quot; alt=&quot;Gelaserte Tangram-Puzzles&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; &#x2F;&gt;&lt;&#x2F;p&gt;
+&lt;p&gt;&lt;img src=&quot;..&#x2F;..&#x2F;..&#x2F;media&#x2F;blog&#x2F;2026&#x2F;weihnachten&#x2F;wichtel.jpg&quot; alt=&quot;Genähte Wichtel vor der Nähmaschine&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; &#x2F;&gt;&lt;&#x2F;p&gt;
+</description>
+      </item>
       <item>
           <title>Weihnachts-Editionen CoderDojo und Jugend hackt Lab 🎄</title>
           <pubDate>Sun, 30 Nov 2025 21:55:00 +0000</pubDate>
